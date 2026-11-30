@@ -10,8 +10,8 @@ def first_program(nums):
     execution_time=end-start
     return total,j,execution_time
 
-resultat = first_program([1+2+3+4+5+6+7+8])
-print(resultat)
+result = first_program([1+2+3+4+5+6+7+8])
+print(result)
 #===================================================
 def second_program(nums):
     
@@ -23,5 +23,5 @@ def second_program(nums):
            j=j+1
     return m,j
 
-resultat = second_program([1,2,3,4,5,6,7,8])
-print(resultat)
+result = second_program([1,2,3,4,5,6,7,8])
+print(result)
