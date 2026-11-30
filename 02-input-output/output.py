@@ -1,0 +1,7 @@
+print("python course")
+print("Module", 8)
+print()
+print("a","b","c",sep="-")
+print("No new file", end="")
+print("-continued")
+print("Zażółć gęślą jaźń — café, naïve")
