@@ -1,0 +1,8 @@
+print("=== calculator ===")
+print("1. Add")
+print("2. Substract")
+print("3. multiply")
+print("4. Divide")
+print("0. Exit")
+choice= input("choose an option: ")
+print("you chose:", choice)
