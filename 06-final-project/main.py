@@ -1,4 +1,6 @@
-while True:
+choice = ""
+
+while choice != "0":
     print("=== calculator ===")
     print("1. Add")
     print("2. Subtract")
