@@ -8,7 +8,7 @@ while True:
     choice = input("choose an option: ")
     
     if choice == "0":
-        break
+        print("goodbye!")
     elif choice == "1":
         num1 = float(input("Enter the first number: "))
         num2 = float(input("Enter the second number: "))
@@ -30,7 +30,7 @@ while True:
         else:
             print("Result:", num1 / num2)
     else:
-        print("Invalid choice, please try again.")
+        print("Unknown option")
    
   
   
