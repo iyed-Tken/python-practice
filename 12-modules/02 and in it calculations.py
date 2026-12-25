@@ -1,2 +1,2 @@
-from math import double
+from calculations import double
 print(double(8))
